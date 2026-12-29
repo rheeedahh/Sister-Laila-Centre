@@ -8,6 +8,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500;1,600&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
+<style>
+  .laila-frame { position: relative; border: 2px solid var(--gold); background: var(--cream); }
+  .laila-frame .waiting { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; text-align: center; padding: 20px; color: var(--navy); }
+  .laila-frame .waiting svg { width: 72px; height: 72px; color: var(--gold); }
+  .laila-frame .waiting strong { font-family: var(--display); font-size: 1.25rem; }
+  .laila-frame .waiting span { color: var(--ink-soft); font-size: 0.9rem; }
+  .laila-frame img { position: absolute; inset: 0; }
+</style>
 </head>
 <body>
 
@@ -44,15 +52,20 @@
 <section class="bg-paper">
   <div class="wrap grid-2 grid-2-center">
     <div>
-      <div class="memory-photo memory-photo--portrait">
-        <img src="assets/images/laila.jpg" alt="Late Sister Laila">
+      <div class="memory-photo memory-photo--portrait laila-frame">
+        <div class="waiting">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+          <strong>Late Sister Laila</strong>
+          <span>Photograph coming soon</span>
+        </div>
+        <!-- Her photo appears here by itself once assets/images/laila.jpg is uploaded -->
+        <img src="assets/images/laila.jpg" alt="Late Sister Laila" onerror="this.remove()">
       </div>
     </div>
     <div>
       <p class="eyebrow">In Loving Memory</p>
       <h2>The Legacy of Sister Laila</h2>
       <p>Sister Laila Centre was established to honor the life, vision, and selfless devotion of Late Sister Laila. Her lifelong conviction that educating a girl transforms an entire community serves as our guiding beacon.</p>
-      <p class="quote-line">"[Add a memorable quote or motto from Late Sister Laila here]"</p>
       <p>Her spirit lives on through every student who steps into our classrooms, acquires digital skills, and steps forward with self-assurance.</p>
     </div>
   </div>
